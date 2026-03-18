@@ -1,0 +1,9 @@
+{
+  "item.elementalx.tome_of_elements":   "Книга Стихий",
+  "item.elementalx.staff_of_cataclysm": "Жезл Катаклизмов",
+  "item.elementalx.meteor_iron":         "Метеоритное железо",
+  "block.elementalx.meteor_ore":         "Метеоритная руда",
+  "block.elementalx.ash":                "Вулканический пепел",
+  "block.elementalx.permafrost":         "Вечная мерзлота",
+  "block.elementalx.scorched_earth":     "Выжженная земля"
+}

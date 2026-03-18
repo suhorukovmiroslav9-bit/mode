@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.elementalx.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "GameRendererMixin",
+    "BackgroundRendererMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

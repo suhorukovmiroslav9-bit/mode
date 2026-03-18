@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "elementalx",
+  "version": "${version}",
+  "name": "Elemental X",
+  "description": "10 natural disasters: earthquakes, tornadoes, floods, meteor showers and more!",
+  "authors": ["ElementalX Team"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/elementalx/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.elementalx.ElementalX"],
+    "client": ["com.elementalx.ElementalXClient"]
+  },
+  "mixins": ["elementalx.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1"
+  }
+}
